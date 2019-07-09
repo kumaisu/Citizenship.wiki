@@ -1,10 +1,13 @@
 #Citizenship Config  
 
-・コンソールへの  
-#   Debug ( max / full / Default:normal / none )
-Debug: full
+・コンソールのログレベル設定  
+    max    ： 全てのログを表示する  
+    full   ： 重要なログを表示する  
+    normal ： 動作が認識するレベルで表示する(Default)  
+    none   ： 全く表示しない  
+Debug: normal
 
-#   MySQL Settings
+・MySQL設定
 mysql:
   host: localhost
   port: 3306
