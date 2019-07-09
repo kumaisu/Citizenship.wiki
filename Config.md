@@ -1,5 +1,6 @@
-#Citizenship Config
+#Citizenship Config  
 
+・コンソールへの  
 #   Debug ( max / full / Default:normal / none )
 Debug: full
 
