@@ -1,56 +1,65 @@
-#Citizenship Config  
+# Citizenship Config  
 
-・コンソールのログレベル設定  
-    max    ： 全てのログを表示する  
-    full   ： 重要なログを表示する  
-    normal ： 動作が認識するレベルで表示する(Default)  
-    none   ： 全く表示しない  
-**Debug: normal**
+## コンソールのログレベル設定  
+　　max    ： 全てのログを表示する  
+　　full   ： 重要なログを表示する  
+　　normal ： 動作が認識するレベルで表示する(Default)  
+　　none   ： 全く表示しない  
+  
+**Debug: normal**  
 
-・MySQL設定
-mysql:
-  host: localhost
-  port: 3306
-  database: Citizenship
-  username: root
-  password: password
-
-#   Citizenship Rank
-#   WorldGuard に設定されているグループ名を正しく指定する事
-#   グループ名、昇格に必要な時間（ｈ）
-Rank:
-  - NewFace,24
-  - Civilian,100
-  - Citizen,200
-  - Nation,500
-  - Uiverse,0
-
-#   降格判定　日数、ゼロならば降格無し
-Demotion: 10
-
-#   昇格時Broadcastアナウンスを行うか
-PlayerBroadcast: false
-
-#   牢獄の設定
-#   権限剥奪時のグループ名(WorldGuardに設定しているもの)
-PrisonGroup: Prisoner
-#   剥奪解除に必要な時間（日数）
-PenaltyTime: 1
-#   剥奪時、牢獄エリアにジャンプさせるか？
-Imprisonment: false
-#   牢獄エリアの座標
-Prison:
-  world: world
-  x: 0
-  y: 0
-  z: 0
-  yaw: 0
-  pitch: 0
-#   釈放時の転送座標
-Release:
-  world: world
-  x: 0
-  y: 0
-  z: 0
-  yaw: 0
-  pitch: 0
+## MySQL設定  
+**mysql:**  
+　**host: localhost**  
+　**port: 3306**  
+　**database: Citizenship**  
+　**username: root**  
+　**password: password**  
+  
+## ランク設定  
+WorldGuard に設定されているグループ名を正しく指定する事  
+グループ名、昇格に必要な時間（ｈ）  
+最終ランクの昇格時間はゼロに設定する  
+  
+**Rank:**  
+　**- NewFace,24**  
+　**- Civilian,100**  
+　**- Citizen,200**  
+　**- Nation,500**  
+　**- Uiverse,0**  
+  
+## 降格判定日数  
+ゼロならば、降格判定しない  
+  
+**Demotion: 10**  
+  
+## 昇格時Broadcastアナウンス
+昇格した際、ログインしているプレイヤーに対してアナウンスを実施するか  
+  
+**PlayerBroadcast: false**  
+  
+## 牢獄の設定  
+### 権限剥奪時のグループ名  
+WorldGuardに設定しているもの  
+  
+**PrisonGroup: Prisoner**  
+### 剥奪解除に必要な時間（日数）  
+**PenaltyTime: 1**
+### 剥奪時、牢獄エリアにジャンプ  
+**Imprisonment: false**  
+### 牢獄エリアの座標  
+**Prison:**  
+　**world: world**  
+　**x: 0.0**  
+　**y: 0.0**  
+　**z: 0.0**  
+　**yaw: 0.0**  
+　**pitch: 0.0**  
+### 釈放時の転送座標  
+**Release:**  
+　**world: world**  
+　**x: 0.0**  
+　**y: 0.0**  
+　**z: 0.0**  
+　**yaw: 0.0**  
+　**pitch: 0.0**  
