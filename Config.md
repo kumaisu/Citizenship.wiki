@@ -5,7 +5,7 @@
     full   ： 重要なログを表示する  
     normal ： 動作が認識するレベルで表示する(Default)  
     none   ： 全く表示しない  
-Debug: normal
+**Debug: normal**
 
 ・MySQL設定
 mysql:
