@@ -1,6 +1,6 @@
-Welcome to the Citizenship wiki!  
+# Welcome to the Citizenship wiki!  
   
-#Overview
+## Overview  
   
 Citizenship は、プレイヤーのログイン経過時間に応じて、Permissionグループを変更するプラグインです  
 Citizenship is a plugin that changes the Permission group according to the player login elapsed time  
