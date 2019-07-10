@@ -44,8 +44,8 @@ WorldGuardに設定しているもの
   
 **PrisonGroup: Prisoner**  
 ### 剥奪解除に必要な時間（日数）  
-ゼロの時、自動釈放は行わない
-**PenaltyTime: 1**
+ゼロの時、自動釈放は行わない  
+**PenaltyTime: 1**  
 ### 剥奪時、牢獄エリアにジャンプ  
 **Imprisonment: false**  
 ### 牢獄エリアの座標  
