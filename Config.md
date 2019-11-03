@@ -48,7 +48,7 @@ WorldGuardに設定しているもの
 **PenaltyTime: 1**  
 ### 牢獄エリアの座標  
 **Prison:**  
-　**enable: true**
+　**enable: true**  
 　**world: world**  
 　**x: 0.0**  
 　**y: 0.0**  
@@ -57,7 +57,7 @@ WorldGuardに設定しているもの
 　**pitch: 0.0**  
 ### 釈放時の転送座標  
 **Release:**  
-　**enable: true**
+　**enable: true**  
 　**world: world**  
 　**x: 0.0**  
 　**y: 0.0**  
