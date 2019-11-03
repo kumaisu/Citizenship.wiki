@@ -13,12 +13,10 @@ ranks Console [max/full/normal/none]|コンソールへのログレベルを変�
 ranks addplayer [player name]|プレイヤーの強制登録 (通常は使用しない)
 ranks getuuid [player name]|プレイヤーのUUIDを閲覧する
   
-※1昇格降格に際して、評価時間の再計算はされません
-  
 COMMAND|Description  
 ---|---  
 jail u:player name [r:reason]|プレイヤーを投獄する
-jail release u:player name|プレイヤーを釈放する (強制的にランク１に設定され、評価時間もリセットされます)
+jail release u:player name|プレイヤーを釈放する (※1)
 jail list|投獄中のプレイヤー一覧
 jail alllist|投獄理由の一覧
 jail change i:ID r:reason|投獄理由の変更
@@ -28,3 +26,6 @@ COMMAND|Description
 ---|---  
 yellow list [u:player name] [d:date] [l:line]|イエローカード一覧
 yellow reset [u:player name]|カードのリセット
+
+※1昇格降格に際して、評価時間の再計算はされません  
+  
